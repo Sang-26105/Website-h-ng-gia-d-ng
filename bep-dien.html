@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bếp Điện - Thế Giới Gia Dụng Online</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="container d-flex justify-content-between align-items-center">
+        <div class="logo">
+            <a href="TrangChu.html" style="text-decoration: none;">
+                <span>Thế giới gia dụng</span>
+                <strong>Online</strong>
+            </a>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Bạn cần tìm gì hôm nay...">
+    
+            <button id="searchBtn"><i class="bi bi-search"></i></button>
+        </div>
+
+        <div class="top-icons">
+            <span class="hotline">📞 0342.581.432</span>
+            <a href="gio-hang.html" class="text-dark" style="text-decoration: none; position: relative; margin-left: 15px;">
+                <i class="bi bi-cart" style="font-size: 22px;"></i>
+                <span id="cartCount" class="badge bg-danger" style="position: absolute; top: -5px; right: -10px; border-radius: 50%;">0</span>
+            </a>
+            <i class="bi bi-headset" style="margin-left: 20px; font-size: 22px;"></i>
+        </div>
+    </div>
+</div>
+
+<nav class="navbar navbar-expand-lg navbar-dark main-menu">
+    <div class="container">
+        <ul class="nav">
+            <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+            <li class="nav-item"><a class="nav-link" href="bep-dien.html">Bếp điện</a></li>
+            <li class="nav-item"><a class="nav-link" href="gia-dung-nhat.html">Gia dụng Nhật</a></li>
+            <li class="nav-item"><a class="nav-link" href="may-hut-mui.html">Máy hút mùi</a></li>
+            <li class="nav-item"><a class="nav-link" href="lien-he.html">Liên hệ</a></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="container mt-4">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Bếp điện</li>
+      </ol>
+    </nav>
+
+    <div class="section-title">DANH SÁCH BẾP ĐIỆN</div>
+    
+    <div class="row mt-3">
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="3.png" 
+                    onclick="viewDetail(1, 'Bếp Điện Từ Đôi GERTECH GT-5202B', 19500000, '3.png', 'Công suất: 4000W; Mặt kính: Schott Ceran; Bảo hành: 2 năm')" 
+                    style="cursor: pointer;" alt="Bếp từ">
+                <h6>Bếp Điện Từ Đôi GERTECH GT-5202B</h6>
+                <p class="price">19.500.000đ</p>
+                <button class="btn btn-primary btn-sm" onclick="addToCart(1, 'Bếp Từ Đôi Gertech', 19500000, '3.png')">Mua ngay</button>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="1.jpg" 
+                    onclick="viewDetail(2, 'Bếp điện từ đôi GT-6202 Malaysia', 11500000, '1.jpg', 'Mặt kính Ceramic chịu lực, chịu nhiệt; Điện áp: 220VAC/50Hz; Công suất thực tế: 2000W;  Kích thước: 725 x 425 x 70 mm; Bảo hành: 2 năm')" 
+                    style="cursor: pointer;"  alt="Bếp điện">
+                <h6>Bếp điện từ đôi GT-6202 Malaysia</h6>
+                <p class="price">11.500.000đ</p>
+                <button class="btn btn-primary btn-sm" onclick="addToCart(2, 'Bếp điện từ', 11500000, '1.jpg')">Mua ngay</button>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="4.png" 
+                    onclick="viewDetail(3, 'BẾP ĐÔI TỪ KẾT HỢP HỒNG NGOẠI KV 03 CỠ NHỎ', 4100000, '4.png', 'Trọng lượng: 6kg.; Kích thước bao bì (D x R x C): 625 x 365 x 125 mm; Công suất: 1800 – 2000W; Điện áp: 220V – 50Hz; Bảo hành: 36 tháng, 1 đổi 1 trong vòng 6 tháng đầu tiên nếu có lỗi phát sinh từ phía nhà sản xuất.')" 
+                    style="cursor: pointer;"  alt="Bếp đôi">
+                <h6>BẾP ĐÔI TỪ KẾT HỢP HỒNG NGOẠI KV 03 CỠ NHỎ</h6>
+                <p class="price">4.100.000đ</p>
+                <button class="btn btn-primary btn-sm" onclick="addToCart(103, 'Bếp Điện Từ Kết Hợp', 4100000, '4.png')">Mua ngay</button>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="2.jpg" 
+                    onclick="viewDetail(4, 'Bếp Điện Từ STEBA IK500', 18500000, '2.jpg', 'Model:	IK500; Màu sắc:	Đen; Nhà sản xuất:	Steba; Xuất xứ:	Đức; Thời gian bảo hành:	24 tháng; Khối lượng sản phẩm (kg):	2.3 kg')" 
+                    style="cursor: pointer;" alt="Bếp từ">
+                <h6>Bếp Điện Từ STEBA IK500</h6>
+                <p class="price">18.500.000đ</p>
+                <button class="btn btn-primary btn-sm" onclick="addToCart(4, 'Bếp điện từ', 18500000, '2.jpg')">Mua ngay</button>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="7.png" 
+                    onclick="viewDetail(5, 'BẾP NƯỚNG ĐIỆN KHÔNG KHÓI KOCHI', 900000, '7.png', 'Kích thước khu vực nướng: 30 x 50 cm; Chức năng chiên, rán, xào, nấu thức ăn trực tiếp và tiết kiệm điện; Công suất 1500, dùng liên tục trong 60 phút chỉ tốn 0,9 số điện; Linh kiện nhập khẩu trực tiếp tại Nhật Bản, lắp ráp tại nhà máy của Việt Nam.')" 
+                    style="cursor: pointer;" alt="Bếp nướng">
+                <h6>BẾP NƯỚNG ĐIỆN KHÔNG KHÓI KOCHI</h6>
+                <p class="price">900.000đ</p>
+                <button class="btn btn-primary btn-sm" onclick="addToCart(5, 'Bếp nướng', 900000, '7.png')">Mua ngay</button>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="9.png" 
+                   onclick="viewDetail(6, 'BẾP NƯỚNG ĐIỆN KHÔNG KHÓI KOCHI (MÀU ĐÁ)', 945000, '9.png', 'Kích thước khu vực nướng: 30 x 50 cm; Chức năng chiên, rán, xào, nấu thức ăn trực tiếp và tiết kiệm điện; Công suất 1500, dùng liên tục trong 60 phút chỉ tốn 0,9 số điện; Chế độ tự động ngắt khi nhiệt độ cao đảm bảo an toàn tuyệt đố')" 
+                    style="cursor: pointer;" alt="Bếp nướng">
+                <h6>BẾP NƯỚNG ĐIỆN KHÔNG KHÓI KOCHI (MÀU ĐÁ)</h6>
+                <p class="price">945.000đ</p>
+                <button class="btn btn-primary btn-sm" onclick="addToCart(6, 'Bếp nướng', 945000, '9.png')">Mua ngay</button>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="5.jpg" 
+                    onclick="viewDetail(7, 'Bếp ga mini Maxsun MS-520', 350000, '5.jpg', 'Thương hiệu: Maxsun (Hàn Quốc); Model: MS-520; Công Suất: 2.2 kW;  Kích thước: 343 x 280 x 113 mm; Trọng lượng: 1.4 kg; Gas sử dụng: Bình gas mini (butane); Bảo hành: 1 năm')" 
+                    style="cursor: pointer;" alt="Bếp ga">
+                <h6>Bếp ga mini Maxsun MS-520</h6>
+                <p class="price">350.000đ</p>
+                <button class="btn btn-primary btn-sm" onclick="addToCart(7, 'Bếp ga mini', 350000, '5.jpg')">Mua ngay</button>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="6.jpg" 
+                    onclick="viewDetail(8, 'Bếp ga mini Maxsun Latte', 500000, '6.jpg', 'Model:	LATTE; Nhà sản xuất:	Maxsun; Thương hiệu đến từ:	Hàn Quốc; Xuất xứ sản phẩm:	Trung Quốc; Thời gian bảo hành:	12 Tháng')" 
+                    style="cursor: pointer;" alt="Bếp ga">
+                <h6>Bếp ga mini Maxsun Latte</h6>
+                <p class="price">500.000đ</p>
+                <button class="btn btn-primary btn-sm" onclick="addToCart(8, 'Bếp Điện Từ Kết Hợp', 500000, '6.jpg')">Mua ngay</button>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="product-card">
+                <img src="11.jpg" 
+                    onclick="viewDetail(9, 'Bếp hồng ngoại Nanoco NICL350', 645000, '11.jpg', 'Thương hiệu	NANOCO; Công suất: 2000W; Bảo hành	12 tháng; Nguồn điện: 220-240 V – 50/60 Hz; Chất liệu: Mặt kính Crystal nhám siêu bền; Kích thước sản phẩm: 420x298x65 mm; Khối lượng: 2.54 kg')" 
+                    style="cursor: pointer;" alt="Bếp hồng ngoại">
+                <h6>Bếp hồng ngoại Nanoco NICL350</h6>
+                <p class="price">645.000đ</p>
+                <button class="btn btn-primary btn-sm" onclick="addToCart(9, 'Bếp hồng NGOẠI', 645000, '11.jpg')">Mua ngay</button>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <div class="text-center mt-5 mb-5">
+        <a href="index.html" class="btn btn-outline-secondary">
+            <i class="bi bi-arrow-left"></i> Quay lại trang chủ
+        </a>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+
+<div class="floating-contact">
+
+    <a href="https://zalo.me/0342581432" target="_blank" class="floating-item zalo-bg" title="Chat Zalo hỗ trợ">
+        <i class="bi bi-chat-text"></i>
+    </a>
+</div>
+<footer class="py-4 mt-5" style="background-color: #4a74ff;">
+    <div class="container text-white">
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <h5 class="fw-bold">GIA DỤNG ONLINE</h5>
+                <p class="small">Chuyên thiết bị bếp, máy hút mùi và hàng gia dụng Nhật Bản chính hãng.</p>
+            </div>
+            <div class="col-md-6">
+                <h5 class="fw-bold">THÔNG TIN LIÊN HỆ</h5>
+                <ul class="list-unstyled small">
+                    <li class="mb-1"><i class="bi bi-telephone-fill me-2"></i>Hotline: 0342.581.432</li>
+                    <li class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>Địa chỉ: Vĩnh Long, Việt Nam</li>
+                    <li><i class="bi bi-clock-fill me-2"></i>Thời gian: Hỗ trợ 24/7</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="bg-white">
+        <div class="text-center mt-2 small">
+            © 2024 Thế Giới Gia Dụng Online.
+        </div>
+    </div>
+</footer>
+</body>
+</html>
